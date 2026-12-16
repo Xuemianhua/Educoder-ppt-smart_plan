@@ -8,7 +8,7 @@
 
 ## 第 1 步：打开课件页
 
-用浏览器（Edge / Chrome）登录头歌，打开你要下载的那页课件，地址类似：
+用浏览器（Edge / Chrome）登录头歌，打开你要下载的那个智慧学习的课件页，地址类似：
 
 ```
 https://www.educoder.net/classrooms/student/<课程ID>/smart_plan/<计划ID>/ppt_info/info
@@ -22,13 +22,15 @@ https://www.educoder.net/classrooms/student/<课程ID>/smart_plan/<计划ID>/ppt
 
 ## 第 2 步：找到请求头
 
-1. 在这一页按 `F12`，打开开发者工具
+1. 在这一页按 `F12`，打开开发者工具。或者在空旷的地方右键，找到检查（以edge为例）。
+![检查](images/检查.png)
 2. 切到 **网络（Network）** 标签
-3. 按 `F5` 刷新页面
-4. 在请求列表里点一条域名是 **`data.educoder.net`** 的请求
-   - 列表太长时，点上方筛选器里的 **Fetch/XHR**，再看名字里带 `.json` 的
-   - 找不到就把列表拉到最上面，`get_user_info.json`、`setting.json` 这类都可以
-5. 在右边点 **标头（Headers）**，往下滚到 **请求标头（Request Headers）**
+![network](images/网络.png)
+3. 按 `F5` 刷新页面,或者点下检查页面下的刷新按钮。
+4. 在请求列表里找到"setting.json"点开。
+![找不到说明你没在智慧学习的具体某个课件的页面下](images/setting.png)
+5. 在右边点 **标头（Headers）**，往下滚到 **请求标头（Request Headers）**,点击"原始"可以很方便的把整个复制下来。
+![Request Headers](images/请求头.png)
 6. 从第一行开始，把整块内容都选中、复制
 
 把复制的内容粘贴到程序里的 **② 请求头** 框。

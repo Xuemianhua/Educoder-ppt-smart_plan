@@ -1,6 +1,8 @@
 # 头歌课件下载器（EduCoder PPT Downloader）
 
-> 把你在头歌（EduCoder）上能看到的课件，一键提取成**原始 PPTX**，并可自动转成 **PDF**。
+> 把你在头歌（EduCoder）上能看到的智慧学习，一键提取成**原始 PPTX**，并可自动转成 **PDF**。
+
+[![Download](https://img.shields.io/github/v/release/Xuemianhua/Educoder-ppt-smart_plan)](https://github.com/Xuemianhua/Educoder-ppt-smart_plan/releases/latest)
 
 ![界面截图](docs/images/screenshot.png)
 
@@ -21,7 +23,7 @@
 
 ### 方式一：下载 exe（Windows，免装 Python）
 
-到仓库的 **Releases** 页面下载 `educoder-ppt-gui.exe`，双击运行即可。
+到仓库的 [Releases 页面](https://github.com/Xuemianhua/Educoder-ppt-smart_plan/releases/latest) 页面下载 `educoder-ppt-gui.exe`，双击运行即可。
 
 ### 方式二：从源码运行
 
@@ -40,6 +42,7 @@ Windows 也可以直接双击 `run.bat`。
 2. **粘贴请求头**：按 `F12` → **网络 / Network** → 刷新页面 → 点开一条 `data.educoder.net` 开头的请求 → **标头 / Headers** → **请求标头 / Request Headers**，整段复制粘贴到 ②
    - 或者右键那条请求 → **复制** → **以 cURL 格式复制**，整段粘贴也行
    - 工具只需要其中的 `Pc-Authorization`、`X-EDU-Signature`、`X-EDU-Timestamp`、`Cookie`、`Referer`、`User-Agent`
+   - 
 3. **点「开始提取」**，等着看日志。成功后在输出目录里得到 `.pptx`（勾选了转 PDF 的话还有 `.pdf`）
 
 更细的图文步骤见 [docs/tutorial.md](docs/tutorial.md)。
