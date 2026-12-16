@@ -1,0 +1,27 @@
+# 本机登录态 / 配置（含敏感信息，绝不能提交）
+config.json
+session.json
+session.txt
+
+# 下载的课件与转换产物（版权归原作者，不要放进仓库）
+out/
+*.pptx
+*.ppt
+*.pdf
+*.part
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.egg-info/
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

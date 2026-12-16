@@ -1,0 +1,7 @@
+{
+  "_说明": "这是 config.json 的字段样板，只用来展示格式。真实的 config.json 由程序在本机自动生成，含登录态，已被 .gitignore 忽略。",
+  "url": "https://www.educoder.net/classrooms/student/YOUR_COURSE_ID/smart_plan/YOUR_PLAN_ID/ppt_info/info?s=1",
+  "headers": "GET /api/setting.json HTTP/1.1\nPc-Authorization: YOUR_PC_AUTHORIZATION_OR_SESSION_VALUE\nX-EDU-Signature: YOUR_X_EDU_SIGNATURE\nX-EDU-Timestamp: YOUR_X_EDU_TIMESTAMP\nCookie: _educoder_session=YOUR_EDUCODER_SESSION_VALUE",
+  "outdir": "out",
+  "remember": true
+}
